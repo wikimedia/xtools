@@ -41,7 +41,7 @@
 	"auto-edits": "Suntingan (separa-)automatik",
 	"auto-edits-bot": "Pengguna ini ialah sebuah bot. Semua suntingannya mungkin terautomatik. Statistik yang ditampilkan di sini dibuat berdasarkan suntingan yang dibuat menggunakan perkakas yang sudah dikenali.",
 	"auto-edits-tagged": "Suntingan (separa) automatik ditag",
-	"auto-edits-counts-desc": "Beberapa kegunaan perkakas bertumpang tindih (misal mengundurkan ke suatu semakan yang merupakan sebuah alihan dihitung sebagai Rollback dan juga sebagai Redirect), jadi jumlah suntingan yang dibuat menggunakan masing-masing perkakas mungkin berbeza dari $1.",
+	"auto-edits-counts-desc": "Beberapa kegunaan perkakas bertumpang tindih (misal mengundurkan ke suatu semakan yang merupakan sebuah alihan dihitung sebagai Unduran \"Rollback\" dan juga sebagai Lencongan \"Redirect\"), jadi jumlah suntingan yang dibuat menggunakan masing-masing perkakas mungkin berbeza dari $1.",
 	"auto-edits-counts-desc-grand-total": "jumlah keseluruhan",
 	"auto-edits-logged-out": "Anda perlu log masuk untuk menggunakan konfigurasi kotak pasir. Sekiranya tidak sila gunakan konfigurasi pengeluaran.",
 	"auto-edits-misconfiguration": "Perkakas \"$1\" telah salah terkonfigurasi. Sila minta bantuan penyelia pada $2",
