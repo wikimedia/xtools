@@ -322,7 +322,7 @@
 	"pager-older-n": "{{PLURAL:$1|یک مورد قدیمی‌تر|$1 مورد قدیمی‌تر}}",
 	"pages": "صفحه‌",
 	"pages-created": "صفحه‌های ایجاد شده",
-	"pages-created-deleted": "صفحه‌های ایجاد شده (حذف شده)",
+	"pages-created-deleted": "صفحه‌های ایجادشده (حذف‌شده)",
 	"pages-created-deleted-desc": "$2 {{PLURAL:$1|صفحه|صفحه}} ساخته شدند که پس از آن حذف شده‌اند",
 	"pages-created-live": "صفحه‌های ایجاد شده (زنده)",
 	"pages-created-live-desc": "$2 {{PLURAL:$1|صفحه|صفحه}} ساخته‌شد",
