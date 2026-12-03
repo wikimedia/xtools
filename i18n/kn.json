@@ -2,6 +2,7 @@
 	"@metadata": {
 		"authors": [
 			"Gopala Krishna A",
+			"Srf123",
 			"ಮಲ್ನಾಡಾಚ್ ಕೊಂಕ್ಣೊ"
 		]
 	},
@@ -29,6 +30,7 @@
 	"bytes": "ಬೈಟ್‌ಗಳು",
 	"categories": "ವರ್ಗಗಳು",
 	"category": "ವರ್ಗ",
+	"contributions": "ಕಾಣಿಕೆಗಳು",
 	"date": "ದಿನಾಂಕ",
 	"date-range": "$1 - $2",
 	"delete": "ಅಳಿಸು",
@@ -38,6 +40,7 @@
 	"download-label": "ಡೌನ್‍ಲೋಡ್",
 	"edit-count-desc": "$2 {{PLURAL:$1|ಸಂಪಾದನೆ|ಸಂಪಾದನೆಗಳು}}",
 	"edit-summaries": "ಸಂಪಾದನೆಯ ಸಾರಾಂಶಗಳು",
+	"edit-summaries-percentage": "ಸಂಪಾದನೆಯ ಸಾರಾಂಶಗಳು %",
 	"edit-summary": "ಸಂಪಾದನೆಯ ಸಾರಾಂಶ",
 	"editors": "ಸಂಪಾದಕರು",
 	"edits": "ಸಂಪಾದನೆಗಳು",
@@ -60,6 +63,7 @@
 	"logout": "ಲಾಗ್ ಔಟ್",
 	"mainspace": "Main",
 	"minor-edits": "ಚುಟುಕು ಸಂಪಾದನೆಗಳು",
+	"minor-edits-percentage": "ಚುಟುಕು ಸಂಪಾದನೆಗಳು %",
 	"monday": "ಸೋಮವಾರ",
 	"month": "ತಿಂಗಳು",
 	"more": "ಇನ್ನಷ್ಟು",
@@ -90,12 +94,14 @@
 	"project": "ಯೋಜನೆ",
 	"projects": "ಯೋಜನೆಗಳು",
 	"prose": "ಪಠ್ಯ",
+	"re-protect": "(ಮರು)ಸಂರಕ್ಷಿಸು",
 	"recent-activity": "ಇತ್ತೀಚೆಗಿನ ಚಟುವಟಿಕೆ",
 	"redirect": "ಪುನರ್ನಿರ್ದೇಶನ",
 	"redirects": "ಪುನರ್ನಿರ್ದೇಶನಗಳು",
 	"redirfilter-noredirects": "ಪುನರ್ನಿರ್ದೇಶನಗಳನ್ನು ಹೊರತುಪಡಿಸಿ",
 	"references": "ಉಲ್ಲೇಖಗಳು",
 	"registration-date": "ನೊಂದಣಿ ದಿನಾಂಕ",
+	"reprotect": "ಮರುಸಂರಕ್ಷಿಸು",
 	"rights": "ಹಕ್ಕುಗಳು",
 	"saturday": "ಶನಿವಾರ",
 	"sections": "ವಿಭಾಗಗಳು",
